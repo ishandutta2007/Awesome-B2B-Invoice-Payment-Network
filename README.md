@@ -134,18 +134,12 @@ A curated list of the best open-source B2B invoice & payment network software, P
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Sage Network (Sage Business Cloud)](https://sage.com) - Connected cloud accounting, payroll, and B2B digital network enabling automated e-invoicing, supplier-buyer transaction syncing, and instant payments.
-
-* [BILL (formerly Bill.com)](https://bill.com) - AI-powered financial operations platform and B2B payment network connecting millions of businesses to automate accounts payable (AP), accounts receivable (AR), and ACH/wire/check payments.
-
-* [Coupa Business Spend Management (BSM)](https://coupa.com) - AI-driven enterprise Business Spend Management platform and supplier network unifying procurement, e-invoicing, AP automation, treasury, and supply-chain collaboration.
-
-* [SAP Business Network (formerly Ariba Network)](https://sap.com) - World's largest B2B trading partner network connecting millions of buyers and suppliers for automated catalogs, purchase orders, e-invoicing, and supply-chain finance.
-
-* [Tradeshift](https://tradeshift.com) - Cloud-based business commerce and e-invoicing network enabling global buyers and suppliers to collaborate on purchase orders, compliant e-invoices, and early payments.
-
-* [Basware](https://basware.com) - Global enterprise accounts payable automation and networked purchase-to-pay platform offering touchless invoice processing and compliant e-invoicing across 175+ countries.
-
-* [Tungsten Automation (formerly Kofax / Tungsten Network)](https://tungstenautomation.com) - Global B2B e-invoicing and workflow automation network ensuring compliant electronic invoice delivery, tax validation, and intelligent document processing.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [SAP Business Network (formerly Ariba Network)](https://sap.com) | World's largest B2B trading partner network connecting millions of buyers and suppliers for automated catalogs, purchase orders, e-invoicing, and supply-chain finance. | **$0/mo** (Standard Account); Enterprise Account adds annual subscription + **0.155%–0.35%** transaction fee | **Free forever** (Standard Account) up to **$50,000 USD** volume and **< 5 documents** per buyer over a rolling 12-month period (plus up to 3 private-sector leads) | **~$230B–$255B** market cap; **€36.8B** (~$40B) annual revenue (FY2025) |
+| [Sage Network (Sage Business Cloud)](https://sage.com) | Connected cloud accounting, payroll, and B2B digital network enabling automated e-invoicing, supplier-buyer transaction syncing, and instant payments. | Starts at **£7/mo** (UK Sole Trader) / **~$12–$15/mo** (US/Intl Accounting Start) | **30-day free trial** with full tier features (no permanent free plan) | **~£10.5B–£11.4B** market cap; **£2.78B** annual revenue (FY2026) |
+| [Coupa Business Spend Management (BSM)](https://coupa.com) | AI-driven enterprise Business Spend Management platform and supplier network unifying procurement, e-invoicing, AP automation, treasury, and supply-chain collaboration. | Starts at **~$15,000–$50,000/yr** for SMB/mid-market core modules (+ $25k–$100k+ implementation) | **No free tier or self-serve free trial** (sales-assisted demo / custom scoping only) | **~$8B** valuation (Thoma Bravo); **~$800M+** estimated ARR |
+| [BILL (formerly Bill.com)](https://bill.com) | AI-powered financial operations platform and B2B payment network connecting millions of businesses to automate accounts payable (AP), accounts receivable (AR), and ACH/wire/check payments. | **$0/mo** (Spend & Expense); AP/AR starts at **$49/user/mo** (Essentials) + per-transaction fees | **Free forever** for Spend & Expense; AP/AR offers a **14–30 day free trial** upon sign-up | **~$5.3B–$5.5B** market cap; **~$1.65B–$1.7B** annual revenue (FY2026) |
+| [Tradeshift](https://tradeshift.com) | Cloud-based business commerce and e-invoicing network enabling global buyers and suppliers to collaborate on purchase orders, compliant e-invoices, and early payments. | **$0/mo** (up to 30 invoices/qtr), then **$0.80/transaction** (31–300/qtr); Buyer AP starts **~$3,600/yr** | **Free forever** for sellers up to **30 invoices/credit notes per quarter** (buyers: demo only, no time-bound trial) | **~$2.0B–$2.7B** private valuation; **~$150M–$165M** estimated ARR |
+| [Tungsten Automation (formerly Kofax / Tungsten Network)](https://tungstenautomation.com) | Global B2B e-invoicing and workflow automation network ensuring compliant electronic invoice delivery, tax validation, and intelligent document processing. | Starts at **$129/yr** (desktop Power PDF); enterprise AP/IDP/network suites custom-quoted by volume/bots | **10-day free trial** on select tools (e.g., Tungsten Transact / IDP); enterprise suites require a guided PoC | **~$500M–$1B** annual revenue (~90% ARR; PE-backed by Clearlake & TA Associates) |
+| [Basware](https://basware.com) | Global enterprise accounts payable automation and networked purchase-to-pay platform offering touchless invoice processing and compliant e-invoicing across 175+ countries. | Starts at **~$15,000/yr** (mid-market AP/invoicing, scaled by annual invoice volume) | **No free tier or self-serve free trial** (custom demo / Proof of Concept only) | **~$180M–$400M** estimated ARR (PE-backed by Accel-KKR) |
